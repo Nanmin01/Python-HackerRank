@@ -1,0 +1,23 @@
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+
+#Import the counter collections
+#counter is a function that count the number of
+#iteration a unique integer appear in the system
+from collections import Counter
+
+#K is not used in the system. But we input it to 
+#free space for the rooms numbers to be collected.
+k = int(input())
+rooms = list(map(int, input().split()))
+
+#This a single list of integer that take into account the
+#numbers that appear once in the rooms list
+counts = Counter(rooms)
+
+#Double for loop for an O(n^2) loop
+#Check if a number as count 1. and print that number
+#in a room list.
+for room, count in counts.items():
+    if count == 1:
+        print(room)
+        break
