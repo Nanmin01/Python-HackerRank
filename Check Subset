@@ -1,0 +1,17 @@
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+
+#Read the number of occurence and assign it to t
+t = int(input())
+
+#Use this for loop to input the number of elements
+# and the set into the variable
+for _ in range(t):
+    num_set_A = int(input())
+    elements_A = set(map(int, input().split()))
+    
+    num_set_B = int(input())
+    elements_B = set(map(int, input().split()))
+    
+    #Use the issubset function to find if elements of A belong
+    #to B. If A is a sebset of B. 
+    print(elements_A.issubset(elements_B))
