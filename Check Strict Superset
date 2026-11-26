@@ -1,0 +1,23 @@
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+
+#Read the elements of the set and store them in Set_A
+Set_A = set(map(int, input().split()))
+
+#Read n and store it inside the variable n. 
+n = int(input())
+
+#Test Final_Des  to true
+Final_Des = True
+
+#This for loop read the set B and store it.
+#Check if The Set_A is a strict superset of B
+#Loop through the set B and store them on by n.  
+#Check the set
+for _ in range(n):
+    Set_B = set(map(int, input().split()))
+    
+    if not Set_A > Set_B:
+        Final_Des = False
+
+#This line print the final DECISION.  
+print(Final_Des)
