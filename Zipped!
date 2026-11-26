@@ -1,0 +1,21 @@
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+
+#Read n and x and store them into thier respectives variables
+n , x = map(int, input().split())
+
+#Declare a list to hold the total number of grades. 
+Total_elements= []
+
+#This for loop read the student marks and store them into
+#elements list.  
+for i in range(x):
+    elements = list(map(float, input().split()))
+    Total_elements.append(elements)
+
+#This line find the zip of the total elements
+Grade = zip(*Total_elements)
+
+#Find the avaerage of grades from student
+#with the students marks. 
+for grades in Grade:
+    print (sum(grades)/x)
